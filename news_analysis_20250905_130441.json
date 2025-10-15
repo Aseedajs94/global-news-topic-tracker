@@ -1,0 +1,149 @@
+{
+  "timestamp": "2025-09-05T13:04:41.097424",
+  "type": "topic_search",
+  "topic": "Indian politics",
+  "model_used": "llama3.2:latest",
+  "summary": "Error: Ollama request timed out",
+  "articles": [
+    {
+      "title": "ASU signs agreement with Indian government to improve semiconductor supply chain - KJZZ",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS0JQdTVJa2ZFaVIxUzg2MEp4M2NSQVBSRnRBSHFBdUZmRGNQdTBiMkdndndueHdINlllYmp5Y2FVVG1USlRYRnNNOUlySER6elY5dnNMdGlCYzljR3AyT2Q4ZnpFbEZfNVlZODBfaFFLeGdFbGdPb3ZUd0Y2Z3ZuNEtXU1ZRUzh5TE45U0I2bVpaZHd1UVlwa1dFcFpwUDZNMzJBa05LTVNBM0V5Zzk4Ums5MFNIOVU0cFY5aVZqOA?oc=5",
+      "published": "Thu, 04 Sep 2025 21:02:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOS0JQdTVJa2ZFaVIxUzg2MEp4M2NSQVBSRnRBSHFBdUZmRGNQdTBiMkdndndueHdINlllYmp5Y2FVVG1USlRYRnNNOUlySER6elY5dnNMdGlCYzljR3AyT2Q4ZnpFbEZfNVlZODBfaFFLeGdFbGdPb3ZUd0Y2Z3ZuNEtXU1ZRUzh5TE45U0I2bVpaZHd1UVlwa1dFcFpwUDZNMzJBa05LTVNBM0V5Zzk4Ums5MFNIOVU0cFY5aVZqOA?oc=5\" target=\"_blank\">ASU signs agreement with Indian government to improve semiconductor supply chain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KJZZ</font>",
+      "source": "KJZZ"
+    },
+    {
+      "title": "Explained: Why is the opposition protesting against India's election commission? - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWWGpIQVAySlp5bEJxZGFZSEhPSi01Rm5VR1I2cU1GNFdYODhsV3VWMGg4eDRPZHlyeWRYY0ptbU1URWtfeTJqWDByc2lKV2diaXBsajd1d2ZJd9IBX0FVX3lxTE9MdmFOX3k4UDlqSko2MEhRY21Ramk0cUtNSkJCUl9RZndfUlVWXzZPcjFMTm1VUFlZWTRXTDU3YWpxa3I4SlBJVUpPZzl0WG1XSjJVN1lfY2R2YUZONTBr?oc=5",
+      "published": "Tue, 12 Aug 2025 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWWGpIQVAySlp5bEJxZGFZSEhPSi01Rm5VR1I2cU1GNFdYODhsV3VWMGg4eDRPZHlyeWRYY0ptbU1URWtfeTJqWDByc2lKV2diaXBsajd1d2ZJd9IBX0FVX3lxTE9MdmFOX3k4UDlqSko2MEhRY21Ramk0cUtNSkJCUl9RZndfUlVWXzZPcjFMTm1VUFlZWTRXTDU3YWpxa3I4SlBJVUpPZzl0WG1XSjJVN1lfY2R2YUZONTBr?oc=5\" target=\"_blank\">Explained: Why is the opposition protesting against India's election commission?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+      "source": "BBC"
+    },
+    {
+      "title": "Trump's Tariffs and the Politics of India's Withdrawal of Digital Service Taxes - Tech Policy Press",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3ZxekdZYmxmaEVOMGdkSzFXZXcwQnlUeVRqTU9oT2hsdDNfVnNJaGR1SXJjT3VlSXJIRmFyNF9QSjQ3TDFRd3hrbFJOTWl6Ump5cWpZeHZlZUNuelRxd2RlUzlnNEZ1bHhRVTZraV9fWjN6a1dyN1pRdU5WRWRTWm13S0VTSGlqd1MzR2gxY0R0YnZCWndzUEtqTHgzUmVyMHBObw?oc=5",
+      "published": "Tue, 02 Sep 2025 13:18:45 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3ZxekdZYmxmaEVOMGdkSzFXZXcwQnlUeVRqTU9oT2hsdDNfVnNJaGR1SXJjT3VlSXJIRmFyNF9QSjQ3TDFRd3hrbFJOTWl6Ump5cWpZeHZlZUNuelRxd2RlUzlnNEZ1bHhRVTZraV9fWjN6a1dyN1pRdU5WRWRTWm13S0VTSGlqd1MzR2gxY0R0YnZCWndzUEtqTHgzUmVyMHBObw?oc=5\" target=\"_blank\">Trump's Tariffs and the Politics of India's Withdrawal of Digital Service Taxes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tech Policy Press</font>",
+      "source": "Tech Policy Press"
+    },
+    {
+      "title": "The Nobel Prize and a Testy Phone Call: How the Trump-Modi Relationship Unraveled - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HNF9tWFZsOUliQTRoa0c1dE9tMmo0aHFpX3RLcF9Rc3NOa21EVnExNlRRYS1Pb0VIaEVUSzNPNXA0OER5SzlIRUZHZDNsdnlHdlBPWEcxSUdQeEFZMlVOMm1sUllUbjNmeXZrN214MmxlZ2VxSWo4?oc=5",
+      "published": "Sat, 30 Aug 2025 04:04:29 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1HNF9tWFZsOUliQTRoa0c1dE9tMmo0aHFpX3RLcF9Rc3NOa21EVnExNlRRYS1Pb0VIaEVUSzNPNXA0OER5SzlIRUZHZDNsdnlHdlBPWEcxSUdQeEFZMlVOMm1sUllUbjNmeXZrN214MmxlZ2VxSWo4?oc=5\" target=\"_blank\">The Nobel Prize and a Testy Phone Call: How the Trump-Modi Relationship Unraveled</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+      "source": "The New York Times"
+    },
+    {
+      "title": "Are Canada and India doing enough to repair ties? - DW",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc1JGLWVCblByR3ZwQ29TaS0tdlgtQ05uVmhRb3pKS3RiME1xNmdaVFZPS3ZNVjJzZVF3MFJKR256SnpLSy1JWlVVRXktUXRONVRJMXRmMXBUQjVaTk4zQXltVUZuUWVtcU1iVWRCXzhnQy1hblg1WExOTEd2Q2tfWm5RVjRVeWx40gGIAUFVX3lxTE9LeEsyRWxZY0g1ZExsYjZPZVVBekROZElqNTM4Wk5iZDFoNE1TMW9fU0RULXh4emJWMS1NVVZlWUZuTENaQlEzWl83ZjN4QjBxQ2tLNXhNa2NLLUowZXo5elhKak5XdkkzRWk4RF9HR0o4SWhWWDZ5bFFyTjdfUWNBUDFSR3RSay0?oc=5",
+      "published": "Thu, 04 Sep 2025 14:57:38 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc1JGLWVCblByR3ZwQ29TaS0tdlgtQ05uVmhRb3pKS3RiME1xNmdaVFZPS3ZNVjJzZVF3MFJKR256SnpLSy1JWlVVRXktUXRONVRJMXRmMXBUQjVaTk4zQXltVUZuUWVtcU1iVWRCXzhnQy1hblg1WExOTEd2Q2tfWm5RVjRVeWx40gGIAUFVX3lxTE9LeEsyRWxZY0g1ZExsYjZPZVVBekROZElqNTM4Wk5iZDFoNE1TMW9fU0RULXh4emJWMS1NVVZlWUZuTENaQlEzWl83ZjN4QjBxQ2tLNXhNa2NLLUowZXo5elhKak5XdkkzRWk4RF9HR0o4SWhWWDZ5bFFyTjdfUWNBUDFSR3RSay0?oc=5\" target=\"_blank\">Are Canada and India doing enough to repair ties?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DW</font>",
+      "source": "DW"
+    },
+    {
+      "title": "NC Indian-American group promoted event as political fundraiser. Was that legit? - Raleigh News & Observer",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVUVFbHdQVEZIR1hvSTZtMVl0dF9XZzNBNUo4M3JXREJSSHN2LUNLSkMySENEX2Y0Y0xGM3ZZSXF2MzRDT2ZlNDVWTTRNUFJtUXdSSF9zVDE4cy1ENFZrSWJlYks3QjFuSG1DaHBuV3lJbHI0WWNzSkJjSFJEZVJXWtIBgAFBVV95cUxPQUtZMTRZdmxGVFc2SFRFVUF5WTRFZ2FZbFRxelJwc1NkQ3hoZVA0aHFPSUdmN2pwWHpFNVNtVVRWRXFFX0p3U05kSTBnZlVmeDAwM2NkMUsySC1lcHZrbnBJUXlqSVpEX2YtcW95NG42UHNrdGJqLVVBQVdJNzNDTA?oc=5",
+      "published": "Tue, 02 Sep 2025 09:30:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQVUVFbHdQVEZIR1hvSTZtMVl0dF9XZzNBNUo4M3JXREJSSHN2LUNLSkMySENEX2Y0Y0xGM3ZZSXF2MzRDT2ZlNDVWTTRNUFJtUXdSSF9zVDE4cy1ENFZrSWJlYks3QjFuSG1DaHBuV3lJbHI0WWNzSkJjSFJEZVJXWtIBgAFBVV95cUxPQUtZMTRZdmxGVFc2SFRFVUF5WTRFZ2FZbFRxelJwc1NkQ3hoZVA0aHFPSUdmN2pwWHpFNVNtVVRWRXFFX0p3U05kSTBnZlVmeDAwM2NkMUsySC1lcHZrbnBJUXlqSVpEX2YtcW95NG42UHNrdGJqLVVBQVdJNzNDTA?oc=5\" target=\"_blank\">NC Indian-American group promoted event as political fundraiser. Was that legit?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Raleigh News & Observer</font>",
+      "source": "Raleigh News & Observer"
+    },
+    {
+      "title": "Opinion: Modi’s Emotional Politics Overshadow Flood Tragedies and Job Crisis - Deccan Herald",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmJSVlFsaXYzcV8tSkZheVluR09ReDBiVVVqdUxSbVVBTEtvOWViNXhkRnV6akw0U2ZXVm1SWGtsUHo5aF9VUVN2OF8wN3NIZGl1T0xTem9JNnR6dHIxRTc4UlZhVTdDSHE0azlxSlhvdzBVSlZVald3Z2F5alNhQ0ZSYk9mRkZ6aTlWYVRlLW9feFBKRVlHa2NiVERHNWVselhQR2tGYUlNZEkwZEdheV9B?oc=5",
+      "published": "Fri, 05 Sep 2025 06:13:58 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmJSVlFsaXYzcV8tSkZheVluR09ReDBiVVVqdUxSbVVBTEtvOWViNXhkRnV6akw0U2ZXVm1SWGtsUHo5aF9VUVN2OF8wN3NIZGl1T0xTem9JNnR6dHIxRTc4UlZhVTdDSHE0azlxSlhvdzBVSlZVald3Z2F5alNhQ0ZSYk9mRkZ6aTlWYVRlLW9feFBKRVlHa2NiVERHNWVselhQR2tGYUlNZEkwZEdheV9B?oc=5\" target=\"_blank\">Opinion: Modi’s Emotional Politics Overshadow Flood Tragedies and Job Crisis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deccan Herald</font>",
+      "source": "Deccan Herald"
+    },
+    {
+      "title": "Opinion | What RIC troika means for Modi - The Kathmandu Post",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa1A3RXcwdlU1SlM4MmZUT1NaVFYtZkp3eWtnUnEzQ29DRllGYm0wWkdJc3Z1Q21IQ20zYXJxd2tPeDNCNk1PNmlJRkQ0ajlES3JseFl6cmJzYTQ3dmxBYm92ZDBFUGl3Y2xVeUtLaVF5ZlhpZXQ5bnhHNks2ZWZyQg?oc=5",
+      "published": "Fri, 05 Sep 2025 01:41:15 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQa1A3RXcwdlU1SlM4MmZUT1NaVFYtZkp3eWtnUnEzQ29DRllGYm0wWkdJc3Z1Q21IQ20zYXJxd2tPeDNCNk1PNmlJRkQ0ajlES3JseFl6cmJzYTQ3dmxBYm92ZDBFUGl3Y2xVeUtLaVF5ZlhpZXQ5bnhHNks2ZWZyQg?oc=5\" target=\"_blank\">Opinion | What RIC troika means for Modi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Kathmandu Post</font>",
+      "source": "The Kathmandu Post"
+    },
+    {
+      "title": "Opinion | Observations From A Student of Political Communication - By Derek O'Brien - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdThCMHBCbjlPS215MzVJQjk5UHVkOHZFTWc5YkZIdGZEVmtxRVNDYVY1MzBveFhXVjQwU1FkSWF4R3ZRTi1lSVdNR0YwS20xcjg4VG5vZXdXYWc2cUdPZlNnNzFsWnZuMTluQzNQMmNReHhwalVaRU9sSXdJLTR1eTVtV21XbTRIR1huVDJwcmJrZlFXSWfSAZ4BQVVfeXFMTmloMm5ROXlsOWNHamRlaXNpUVd0TlNpbFp4M1NweTNPWVdzYzdzSzRZcVdrclRya09SbUFMR29MSThUUmJmSDYyQU1aLWRlOGhvdnBuRHlrWmhHdzhfZnBnUzJGNS11VVRPcWYzdHBtaXBFOTVVS1p4SHJYdkJDcUJYN0JESGtWV1RGcHg4NXBwRnV4blFqWm5YSjQ2Snc?oc=5",
+      "published": "Fri, 05 Sep 2025 03:20:26 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQdThCMHBCbjlPS215MzVJQjk5UHVkOHZFTWc5YkZIdGZEVmtxRVNDYVY1MzBveFhXVjQwU1FkSWF4R3ZRTi1lSVdNR0YwS20xcjg4VG5vZXdXYWc2cUdPZlNnNzFsWnZuMTluQzNQMmNReHhwalVaRU9sSXdJLTR1eTVtV21XbTRIR1huVDJwcmJrZlFXSWfSAZ4BQVVfeXFMTmloMm5ROXlsOWNHamRlaXNpUVd0TlNpbFp4M1NweTNPWVdzYzdzSzRZcVdrclRya09SbUFMR29MSThUUmJmSDYyQU1aLWRlOGhvdnBuRHlrWmhHdzhfZnBnUzJGNS11VVRPcWYzdHBtaXBFOTVVS1p4SHJYdkJDcUJYN0JESGtWV1RGcHg4NXBwRnV4blFqWm5YSjQ2Snc?oc=5\" target=\"_blank\">Opinion | Observations From A Student of Political Communication - By Derek O'Brien</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NDTV</font>",
+      "source": "NDTV"
+    },
+    {
+      "title": "DC mayor says she ‘greatly appreciates’ Trump’s surge of federal officers but adds there is ‘break in trust’ with residents – as it happened - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSjMyZDhRMm02UUl6UlhteXhoZno1ejR6LTZ6UndJb0c4TXBjUFBndFY5dTBPdlhXX2xDOW5Mb0gySUNVTFdIVmlfMk91VjA0eC00NjMwX0NtQzZRWVlOUXRpeWpsLTBhSTh3bVYtVy0tM3BMN1EzTV9sODROSGYwZ21EOHF6SXdVcl9RaU9fdmttT3ZDcXNtYzg0RGxnLTlmT0ZJR0NOZEl5cmFYamlLbw?oc=5",
+      "published": "Wed, 27 Aug 2025 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPSjMyZDhRMm02UUl6UlhteXhoZno1ejR6LTZ6UndJb0c4TXBjUFBndFY5dTBPdlhXX2xDOW5Mb0gySUNVTFdIVmlfMk91VjA0eC00NjMwX0NtQzZRWVlOUXRpeWpsLTBhSTh3bVYtVy0tM3BMN1EzTV9sODROSGYwZ21EOHF6SXdVcl9RaU9fdmttT3ZDcXNtYzg0RGxnLTlmT0ZJR0NOZEl5cmFYamlLbw?oc=5\" target=\"_blank\">DC mayor says she ‘greatly appreciates’ Trump’s surge of federal officers but adds there is ‘break in trust’ with residents – as it happened</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Random Musing: Why Peter Navarro evoked the Brahmin Bogeyman - Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnFoZnNJTm4yWGYtMVdhTUxFa09YYnBnUEpLUVBnQ1RvV0I0bndkZzNKY3BQOTlFUGNSSmZqbnhNalVQV0laR3NlQkhWMy1JSVgyUXZiSUpPYWVLckhabWNVRGxZSTM2TTZtYkN0T2xhOHJla2E1T01KSzMycENrY2c2aFU0TFpmcVA2ZDBxZzNjakItcERXWC1SY0J2ZHBUMXhBUWs0LUJ1NV9KUXJBeHotVHQxQnVhS0xic3dFWWZJUnFlZ0lKbzRn0gHPAUFVX3lxTFBDV0pTZU10VmNqb0RFYS05SG5hSV8zYnV3MDFqZWwxUkVncXJ0MktuVzh5U19rMXM1bVB0SWhxRGFNaEdPRnFNNEhfWWhKTXpaS29rajdrUWY1YWtEbzctRU0xZWhFV3RKWG1sWmR5aVFXLU5lZlpMX3hYTmFIbUFGS2pRTDkyYWF5YVFmME5lUzBMNmppaDdLSkF2a2w4UU8xU0hPNE1ETFd2U296VVJPWGNkNmxlaXd5U1pDVktVd28wOHI0Zm1MbzlRRjZiSQ?oc=5",
+      "published": "Mon, 01 Sep 2025 14:40:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnFoZnNJTm4yWGYtMVdhTUxFa09YYnBnUEpLUVBnQ1RvV0I0bndkZzNKY3BQOTlFUGNSSmZqbnhNalVQV0laR3NlQkhWMy1JSVgyUXZiSUpPYWVLckhabWNVRGxZSTM2TTZtYkN0T2xhOHJla2E1T01KSzMycENrY2c2aFU0TFpmcVA2ZDBxZzNjakItcERXWC1SY0J2ZHBUMXhBUWs0LUJ1NV9KUXJBeHotVHQxQnVhS0xic3dFWWZJUnFlZ0lKbzRn0gHPAUFVX3lxTFBDV0pTZU10VmNqb0RFYS05SG5hSV8zYnV3MDFqZWwxUkVncXJ0MktuVzh5U19rMXM1bVB0SWhxRGFNaEdPRnFNNEhfWWhKTXpaS29rajdrUWY1YWtEbzctRU0xZWhFV3RKWG1sWmR5aVFXLU5lZlpMX3hYTmFIbUFGS2pRTDkyYWF5YVFmME5lUzBMNmppaDdLSkF2a2w4UU8xU0hPNE1ETFd2U296VVJPWGNkNmxlaXd5U1pDVktVd28wOHI0Zm1MbzlRRjZiSQ?oc=5\" target=\"_blank\">Random Musing: Why Peter Navarro evoked the Brahmin Bogeyman</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Times of India</font>",
+      "source": "Times of India"
+    },
+    {
+      "title": "India releases water from dams, warns rival Pakistan of cross-border flooding, says source - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYlZCYlc5Z0hBbXhDbjJoVDJWdnl2eVBGTlZRNmY0d1had0ROUjJ6a0ZZckxwLS0xOEtPQzR3TUwzWFVXNXJ1dVZNM0JJTTBvNlhsOVhlZG1RdlQyWHVGN1BKTjJSdXhkaDJfOGNWMVZDVXNIcE5TdGtDYXdDOTZCSGxieU5HVnd0TTh5eUc5bF9FX1g2cFJfUlgyaVlza2trZmNqVGJrcDZKY3RZMG5EYmJQRlRlS1A1a2NseXFfb0NHdmFZYVJ3NTFrTE5kNEFVaUJPN1EwbEppd19nYTlz?oc=5",
+      "published": "Wed, 27 Aug 2025 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYlZCYlc5Z0hBbXhDbjJoVDJWdnl2eVBGTlZRNmY0d1had0ROUjJ6a0ZZckxwLS0xOEtPQzR3TUwzWFVXNXJ1dVZNM0JJTTBvNlhsOVhlZG1RdlQyWHVGN1BKTjJSdXhkaDJfOGNWMVZDVXNIcE5TdGtDYXdDOTZCSGxieU5HVnd0TTh5eUc5bF9FX1g2cFJfUlgyaVlza2trZmNqVGJrcDZKY3RZMG5EYmJQRlRlS1A1a2NseXFfb0NHdmFZYVJ3NTFrTE5kNEFVaUJPN1EwbEppd19nYTlz?oc=5\" target=\"_blank\">India releases water from dams, warns rival Pakistan of cross-border flooding, says source</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "source": "Reuters"
+    },
+    {
+      "title": "What falling out with the US means for India - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByM216czNnVS1kRl9uU0hPX1V1aGFycFBlaXA5S0lMNVg3TFo3MWQzQUh4bVlGNTQ1UnFMcG9qR08wVHBIeVJMblR5NjB2OVNsSGtzU2U2Y0tNSDQ0WE04VXFZMGZNa0hUWjBIQ2FqVEU?oc=5",
+      "published": "Tue, 12 Aug 2025 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFByM216czNnVS1kRl9uU0hPX1V1aGFycFBlaXA5S0lMNVg3TFo3MWQzQUh4bVlGNTQ1UnFMcG9qR08wVHBIeVJMblR5NjB2OVNsSGtzU2U2Y0tNSDQ0WE04VXFZMGZNa0hUWjBIQ2FqVEU?oc=5\" target=\"_blank\">What falling out with the US means for India</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+      "source": "Financial Times"
+    },
+    {
+      "title": "Grand Tamasha’s Best Books of 2024 - Carnegie Endowment for International Peace",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNm1KM2h4ZFZsQzVTOEFGdlVnZm9SRjlKeS1adWdDTjZtXy1NV0JmbHkxLXJ4ZmIzRUlkZjA2bDdFaUl2MkM1eVFISXJoUmY4eHZXM0VqQkFzZWppV0ZPX0JEbGhIWnF0T28yNkllQ2FxNXFHbXZEa2NJNWU1OEcweVM2MnhWbG9Sd2JJd3JGTDFSODJpZ01tYl9ZMkFBZ3NG?oc=5",
+      "published": "Tue, 17 Dec 2024 08:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPNm1KM2h4ZFZsQzVTOEFGdlVnZm9SRjlKeS1adWdDTjZtXy1NV0JmbHkxLXJ4ZmIzRUlkZjA2bDdFaUl2MkM1eVFISXJoUmY4eHZXM0VqQkFzZWppV0ZPX0JEbGhIWnF0T28yNkllQ2FxNXFHbXZEa2NJNWU1OEcweVM2MnhWbG9Sd2JJd3JGTDFSODJpZ01tYl9ZMkFBZ3NG?oc=5\" target=\"_blank\">Grand Tamasha’s Best Books of 2024</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Carnegie Endowment for International Peace</font>",
+      "source": "Carnegie Endowment for International Peace"
+    },
+    {
+      "title": "Global Indian Leaders: 261 Indian-Origin Politicians Elected Worldwide - Deccan Herald",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdVI3ZHJrODlabHpkaVpaYXlrQXN1am5faTJLRVRidnZyNWt6MEh1QmNCLWNpTW5TVVVVOGFHQ05tM1ZQU2R2LUs2WmstdGJmX2NRYnp4OVRiSXJpenVoUElTM3M3b2RqYlBNdXdXbnpIMEpBTERra0pwTVU1R0ZGV2I3X0Vjd1RnUkJmTW0tdk9MOUk4dThCeXNCcEJERktrR2o3X2hTaWtuTzVZWGFVTm1Mbl9SNW9GajhfSG1aMmt4UQ?oc=5",
+      "published": "Wed, 03 Sep 2025 07:29:01 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdVI3ZHJrODlabHpkaVpaYXlrQXN1am5faTJLRVRidnZyNWt6MEh1QmNCLWNpTW5TVVVVOGFHQ05tM1ZQU2R2LUs2WmstdGJmX2NRYnp4OVRiSXJpenVoUElTM3M3b2RqYlBNdXdXbnpIMEpBTERra0pwTVU1R0ZGV2I3X0Vjd1RnUkJmTW0tdk9MOUk4dThCeXNCcEJERktrR2o3X2hTaWtuTzVZWGFVTm1Mbl9SNW9GajhfSG1aMmt4UQ?oc=5\" target=\"_blank\">Global Indian Leaders: 261 Indian-Origin Politicians Elected Worldwide</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deccan Herald</font>",
+      "source": "Deccan Herald"
+    },
+    {
+      "title": "Bihar Assembly Elections 2025: The Importance Of Being Nitish Kumar In Bihar - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONjg0TzllMEF2MUJPMDNFMUdqcUItSDZ5eE5Wem9NVGxYNXlOaTdqNWlnU2VKZWUzQzJqOGxpeFhoX2VNUzRadV9VcThoWGlNWFpEQjhQWXJBbmU2OEphQTZmTUs2a1ZaNGRpT1lNZVB3QWNqYjhJaVRXN2NNd3VQWmc4OGlQd2NwZmxmdDZBZlpnSnctZXF3M0pKMERTMFhKLWVEQmRXU3ZuTER4OUZrMTJSVkdUWks0MmJv?oc=5",
+      "published": "Fri, 05 Sep 2025 05:10:18 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxONjg0TzllMEF2MUJPMDNFMUdqcUItSDZ5eE5Wem9NVGxYNXlOaTdqNWlnU2VKZWUzQzJqOGxpeFhoX2VNUzRadV9VcThoWGlNWFpEQjhQWXJBbmU2OEphQTZmTUs2a1ZaNGRpT1lNZVB3QWNqYjhJaVRXN2NNd3VQWmc4OGlQd2NwZmxmdDZBZlpnSnctZXF3M0pKMERTMFhKLWVEQmRXU3ZuTER4OUZrMTJSVkdUWks0MmJv?oc=5\" target=\"_blank\">Bihar Assembly Elections 2025: The Importance Of Being Nitish Kumar In Bihar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NDTV</font>",
+      "source": "NDTV"
+    },
+    {
+      "title": "India’s Russian oil gains wiped out by Trump’s tariffs - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS1NPdW1JWHdYUVB5OGdPSWZuODVFMnZrREJXR08tU3d0QzRmZldYdXRscHhKeG5UNHdWaFhFb3QwNUMxQy1rQmJ0V2UyUzNRYkFnZ2p5Wm1sRDRCZGxlRkNmQk9jN201NjQ4YTd2cWNlV1dXV3hpSXhQUjltRm92eE1ua2xkYnh5dHZ1c0ZiY1dwMVhZYVB1bTYtSUFfcHhwa2VfaHdLMA?oc=5",
+      "published": "Wed, 27 Aug 2025 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQS1NPdW1JWHdYUVB5OGdPSWZuODVFMnZrREJXR08tU3d0QzRmZldYdXRscHhKeG5UNHdWaFhFb3QwNUMxQy1rQmJ0V2UyUzNRYkFnZ2p5Wm1sRDRCZGxlRkNmQk9jN201NjQ4YTd2cWNlV1dXV3hpSXhQUjltRm92eE1ua2xkYnh5dHZ1c0ZiY1dwMVhZYVB1bTYtSUFfcHhwa2VfaHdLMA?oc=5\" target=\"_blank\">India’s Russian oil gains wiped out by Trump’s tariffs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "source": "Reuters"
+    },
+    {
+      "title": "Global Politics: Trump’s Trade War Pushes India Away from US Ties - Deccan Herald",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHlDWjZMdVRnbUs4OGpOaUhYYTFSM2pObGxpdHk1OXVZeW1acVYtc3dQSDctdXJZNF9qOGRPdGhScTNGa3hCalVUdnVBNWlvRXlzUzI2czRic2h5MEdOVy1xb1lRSUpaQUpwWWVCZFdJdXgzel9iRmhfUzNnLW5GQkw2RHphY3E4WThfbw?oc=5",
+      "published": "Tue, 02 Sep 2025 07:10:49 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHlDWjZMdVRnbUs4OGpOaUhYYTFSM2pObGxpdHk1OXVZeW1acVYtc3dQSDctdXJZNF9qOGRPdGhScTNGa3hCalVUdnVBNWlvRXlzUzI2czRic2h5MEdOVy1xb1lRSUpaQUpwWWVCZFdJdXgzel9iRmhfUzNnLW5GQkw2RHphY3E4WThfbw?oc=5\" target=\"_blank\">Global Politics: Trump’s Trade War Pushes India Away from US Ties</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deccan Herald</font>",
+      "source": "Deccan Herald"
+    },
+    {
+      "title": "Tamil Nadu Politics: BJP Downplays Dhinakaran’s Exit from NDA, Eyes Anti-DMK Unity - Deccan Herald",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSloyTVU3eEk4dkg4bGRObHZ1U2FsSXNmRDViT29kLTkyc08zTDBDOXltLURHa25TN3M2ZVgzNklSN0lsdjdubE1QQkRicU1hSjZlTnM4TUh4SVlfaUJmSWozMjJqdXFEQ3I3YnR2SFc3NVl3dXJqZDRwRlp3cDRVQURPaDljYkVZSzNFUm9KTzhYVkR6NllhLWV4ZllRVUdOLXJ3SW41VEFseFFqUTZZZDRiT0txOHo1N0o0QUdJbmtjQ040Z190Z2d1UGRhVENmTnI3cmlVdw?oc=5",
+      "published": "Thu, 04 Sep 2025 11:01:27 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSloyTVU3eEk4dkg4bGRObHZ1U2FsSXNmRDViT29kLTkyc08zTDBDOXltLURHa25TN3M2ZVgzNklSN0lsdjdubE1QQkRicU1hSjZlTnM4TUh4SVlfaUJmSWozMjJqdXFEQ3I3YnR2SFc3NVl3dXJqZDRwRlp3cDRVQURPaDljYkVZSzNFUm9KTzhYVkR6NllhLWV4ZllRVUdOLXJ3SW41VEFseFFqUTZZZDRiT0txOHo1N0o0QUdJbmtjQ040Z190Z2d1UGRhVENmTnI3cmlVdw?oc=5\" target=\"_blank\">Tamil Nadu Politics: BJP Downplays Dhinakaran’s Exit from NDA, Eyes Anti-DMK Unity</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deccan Herald</font>",
+      "source": "Deccan Herald"
+    },
+    {
+      "title": "Indian Politics: Rahul Gandhi’s ‘Vote Chori’ Fight — Saving Democracy or Comeback Bid? - Deccan Herald",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNElYVHh3TTN1QV90REdINFQ0ZjVTSFJUYzVRal84a0kycWE2a3NUUThPaWotSl95cnNBNlFic0phMk1SMVd5YXprZUVKRFlpWmxxSldXSDRsT2lXWWppUzRPRWlBUEtTQmpjbmFuNmlnRUJfT2RjZ0VTWFM3N2NBNmpJMmd6VXFnZlRvOU5NQlRSWVkwQktpTTJvZ1ZxaTNhZXBkcnpUaHBhcHQxYmxzM3haN1NlWm1yRGJZ?oc=5",
+      "published": "Sun, 17 Aug 2025 07:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNElYVHh3TTN1QV90REdINFQ0ZjVTSFJUYzVRal84a0kycWE2a3NUUThPaWotSl95cnNBNlFic0phMk1SMVd5YXprZUVKRFlpWmxxSldXSDRsT2lXWWppUzRPRWlBUEtTQmpjbmFuNmlnRUJfT2RjZ0VTWFM3N2NBNmpJMmd6VXFnZlRvOU5NQlRSWVkwQktpTTJvZ1ZxaTNhZXBkcnpUaHBhcHQxYmxzM3haN1NlWm1yRGJZ?oc=5\" target=\"_blank\">Indian Politics: Rahul Gandhi’s ‘Vote Chori’ Fight — Saving Democracy or Comeback Bid?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deccan Herald</font>",
+      "source": "Deccan Herald"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "timestamp": "2025-09-05T15:33:47.782391",
+  "type": "topic_search",
+  "topic": "CLIMATE ",
+  "model_used": "llama3.2:latest",
+  "summary": "Here are the summaries:\n\n**Article 1: Joe Rogan's Climate Study Claim**\n\nMain topics: Comedian and podcast host Joe Rogan has claimed a study shows Earth is cooling, but the report's authors disagree with his interpretation. The Guardian article highlights the discrepancy between Rogan's statement and the actual findings.\n\nKey stories: A climate expert disputed Rogan's claim that a study proves Earth is cooling; details of the study are unclear.\n\n**Article 2: Trump's Climate Court Attacks",
+  "articles": [
+    {
+      "title": "Joe Rogan claims study shows Earth cooling – but report’s authors say he’s wrong - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeGlkVkkzZmdzQWNBcFFqejNMRU1IYzlUYzN4YkxNMUd3bVBHLVllazNaaTNHb19uZkQwSWlPM0JOVjNjNWl0M0VqUFViZGM2RlF3UHVjT0M0a1lHVGR4ZWtzdW9LVnM2YzJoZFNHZWlidmo5c3FCdFlId0c1S0IxQjdHNjRWVXJsUllHNWhYRVdlamJnTlBZ?oc=5",
+      "published": "Thu, 04 Sep 2025 12:04:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNeGlkVkkzZmdzQWNBcFFqejNMRU1IYzlUYzN4YkxNMUd3bVBHLVllazNaaTNHb19uZkQwSWlPM0JOVjNjNWl0M0VqUFViZGM2RlF3UHVjT0M0a1lHVGR4ZWtzdW9LVnM2YzJoZFNHZWlidmo5c3FCdFlId0c1S0IxQjdHNjRWVXJsUllHNWhYRVdlamJnTlBZ?oc=5\" target=\"_blank\">Joe Rogan claims study shows Earth cooling – but report’s authors say he’s wrong</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Inside Trump’s Unorthodox Climate Attacks in Courts Nationwide - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSHMzNW9RMWNrdXR4Z1RnR09LY1htS2xvQlJHbkRpQy1DOEZqTGFrUzg4bzFWS1AxSUNiTE1BZWkzMG05NDduYmg0SS1zeWpYMzR0TmJtR2ZicmM4VG5aZ0I3QkVIUnFoRVA0QXJoMVJxN0llb1I5MTF0dzFFLU9VMUxGeElYNTEwalBDOTMtZnRBQQ?oc=5",
+      "published": "Thu, 04 Sep 2025 09:00:21 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNSHMzNW9RMWNrdXR4Z1RnR09LY1htS2xvQlJHbkRpQy1DOEZqTGFrUzg4bzFWS1AxSUNiTE1BZWkzMG05NDduYmg0SS1zeWpYMzR0TmJtR2ZicmM4VG5aZ0I3QkVIUnFoRVA0QXJoMVJxN0llb1I5MTF0dzFFLU9VMUxGeElYNTEwalBDOTMtZnRBQQ?oc=5\" target=\"_blank\">Inside Trump’s Unorthodox Climate Attacks in Courts Nationwide</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+      "source": "The New York Times"
+    },
+    {
+      "title": "The Trump Administration Wants to Switch Off Climate Satellites - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xWmxzZ2hseVdHcHF3OFFZWjZsVDBqVk9zc3NXZzVtZm44bTA4Rk5CZ1plckhXSG1YTHBaUnFmbGNwWkd5M1F0N2hyeUwySWJTVkhYU3k2SENvS2kyNjR4MV9hV2hnWGkxYUFSMk1iUk4xdVFTMnE0dExiNmc?oc=5",
+      "published": "Fri, 05 Sep 2025 09:02:24 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE5xWmxzZ2hseVdHcHF3OFFZWjZsVDBqVk9zc3NXZzVtZm44bTA4Rk5CZ1plckhXSG1YTHBaUnFmbGNwWkd5M1F0N2hyeUwySWJTVkhYU3k2SENvS2kyNjR4MV9hV2hnWGkxYUFSMk1iUk4xdVFTMnE0dExiNmc?oc=5\" target=\"_blank\">The Trump Administration Wants to Switch Off Climate Satellites</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+      "source": "The New York Times"
+    }
+  ]
+}
